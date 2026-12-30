@@ -4,6 +4,8 @@ This is the base notebook I created for the 2014/2015 tutorial on deep learning 
 
 The dataset can be downloaded at https://huggingface.co/datasets/OhmDSP/MLDSD
 
+You can also make your own training pictures with the MATLAB code in the [matlab](matlab) folder.
+
 
 
 <img src="images/figure4.png" alt="Demo" width="600"/>
